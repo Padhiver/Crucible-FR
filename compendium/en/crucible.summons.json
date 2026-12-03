@@ -42,6 +42,10 @@
                             "description": "<p>Your command of the Rune of Death allows for basic communion with the dead and for rudimentary manipulation of unholy forces, producing one of the following effects:</p><ul><li><p>Spread decay over an object no larger than a 1-foot cube, causing plants to wither, metallic objects to rust, wood to become rotten, food to grow foul, or a corpse to rapidly decompose. Magical objects are typically unaffected.</p></li><li><p>Cause a corpse which has been dead for less than seven days or otherwise preserved to perform a lifeless reenactment of its final moments. Its movements imitate those that occurred during the creature's final 30 seconds of life. You have no control over the creature nor can it communicate in any other way.</p></li><li><p>Hasten the death of a willing creature that is currently dying, causing it to pass swiftly and peacefully.</p></li></ul><p>Ennervate may only affect a creature or object you can physically touch. You may attempt other uses similar those above, the effectiveness of which is decided by the Gamemaster.</p>"
                         }
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -84,6 +88,10 @@
                             "description": "<p>Your command of the Rune of Flame allows you to manipulate fire and thermal energy in creative ways, producing one of the following effects:</p><ul><li><p>Manifest a burst of elemental flame in one inch sphere which can ignite a candle, torch, or other flammable materials.</p></li><li><p>Imbue your body with momentary thermal shielding which provides you with immunity to fire damage on an immediately subsequent action that costs <strong>1 Action</strong> or less.</p></li><li><p>Control the movement of flames within a small area, causing them to flicker, dance, or shift in an animated performance of light and shadow.</p></li></ul><p>Enkindle may only affect a creature or object you can physically touch. You may attempt other uses similar those above, the effectiveness of which is decided by the Gamemaster.</p>"
                         }
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -106,6 +114,240 @@
                 "ancestralForm000": {
                     "name": "Ancestral Manifestation",
                     "description": "<p>The Ancestral Guardian is an incorporeal manifestation of watchful spirits. It cannot be harmed, moved against its will, or broken, and other creatures may pass freely through its space. Its overwhelming presence on the battlefield causes it to count as <strong>three creatures</strong> when determining whether an enemy is Flanked.</p>"
+                }
+            }
+        },
+        "animatedBlade000": {
+            "name": "Animated Blade",
+            "tokenName": "Animated Blade",
+            "biography": {
+                "appearance": "<p>A notched and weathered blade hangs in the air, its edge slowly turning as if guided by an unseen hand. It sways and dips with the poise of a duelist taking measure, and its keen edge promises a swift and bloody cut.</p>"
+            },
+            "archetype": {
+                "name": "Animated Blade",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.slashing] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            },
+            "items": {
+                "blindsight000000": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "bloodless0000000": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "falseAppearance0": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "opportunist00000": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "subtleextricatio": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "livingWeapon0000": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "legsweep00000000": {
+                    "name": "Leg Sweep",
+                    "description": "<p>You use a weapon which scales using @Rule[ability.strength] to sweep your enemy off balance, swinging low to knock them from their feet.</p>",
+                    "actions": {
+                        "legSweep": {
+                            "name": "Leg Sweep",
+                            "description": "<p>You make a @Rule[action.strike] with your mainhand weapon. This technique is @Rule[action.difficult] to execute and deals @Rule[action.slight] damage, but if successful renders your target @Condition[prone].</p>",
+                            "effects": {
+                                "Leg Sweep": {
+                                    "name": "Leg Sweep"
+                                }
+                            }
+                        }
+                    }
+                },
+                "heavyStrike00000": {
+                    "name": "Heavy Strike",
+                    "description": "<p>You know how to use a heavy weapon to deliver punishing blows, putting your entire strength behind every swing.</p>",
+                    "actions": {
+                        "heavyStrike": {
+                            "name": "Heavy Strike",
+                            "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
+                        }
+                    }
+                },
+                "weakpoints000000": {
+                    "name": "Weak Points",
+                    "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any <strong>Strike</strong>.</p>"
+                },
+                "bastardSword0000": {
+                    "name": "Bastard Sword",
+                    "description": {
+                        "public": "<p>A bastard sword, also known as a hand-and-a-half sword, is a versatile weapon with a straight, double-edged blade around 40 inches long. This weapon is forged for both single-handed agility and two-handed power.</p>"
+                    }
+                }
+            }
+        },
+        "animatedBludgeon": {
+            "name": "Animated Bludgeon",
+            "tokenName": "Animated Bludgeon",
+            "biography": {
+                "appearance": "<p>A battered cudgel bound in dented iron floats upright, its heavy head bobbing with slow and ponderous menace. Its scarred and battered surface hints at the bone-cracking force behind each swing.</p>"
+            },
+            "archetype": {
+                "name": "Animated Bludgeon",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.bludgeoning] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            },
+            "items": {
+                "blindsight000000": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "bloodless0000000": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "falseAppearance0": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "heavyStrike00000": {
+                    "name": "Heavy Strike",
+                    "description": "<p>You know how to use a heavy weapon to deliver punishing blows, putting your entire strength behind every swing.</p>",
+                    "actions": {
+                        "heavyStrike": {
+                            "name": "Heavy Strike",
+                            "description": "<p>You put your full weight behind a @Rule[action.massive] @Rule[action.strike] with your mainhand weapon. It takes longer to execute, but hits far harder.</p>"
+                        }
+                    }
+                },
+                "livingWeapon0000": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "disarmingstrike0": {
+                    "name": "Disarming Strike",
+                    "description": "<p>A martial technique designed to disarm your opponent, forcing them to drop an object held in their main hand.</p>",
+                    "actions": {
+                        "disarmingStrike": {
+                            "name": "Disarming Strike",
+                            "description": "<p>You make a @Rule[action.strike] against the @Rule[defense.reflex] defense of a single target. The technique is @Rule[action.difficult] to perform and deals @Rule[action.weakened] damage. If successful, this @Rule[action.disarm] attack causes the target to drop its mainhand weapon.</p>"
+                        }
+                    }
+                },
+                "opportunist00000": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "subtleextricatio": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "bullrush00000000": {
+                    "name": "Bull Rush",
+                    "description": "<p>You can use your physical prowess to push past opponents who block your path.</p>",
+                    "actions": {
+                        "bullrush": {
+                            "name": "Bull Rush",
+                            "description": "<p>You move up to your @Rule[movement.stride] with forceful momentum, passing through the space of one other creature along your path. An ally lets you pass freely.</p><p>An enemy contests your passage: make an @Rule[skill.athletics] @Rule[action.skill] attack against its @Rule[defense.fortitude] defense. On a @Rule[dice.success] you drive through its space, knocking it @Condition[prone], and it may not make any @Action[default reactiveStrike] against you. On a @Rule[dice.failure] your movement is blocked and you remain in your current position.</p>",
+                            "effects": {
+                                "Bull Rush": {
+                                    "name": "Bull Rush"
+                                }
+                            }
+                        }
+                    }
+                },
+                "warHammer0000000": {
+                    "name": "War Hammer",
+                    "description": {
+                        "public": "<p>Built to crush plate and shatter shields, the war hammer features a heavy, blunt head mounted atop a reinforced haft, delivering ruin in the hands of those who favor power over finesse.</p>"
+                    }
+                }
+            }
+        },
+        "animatedNeedle00": {
+            "name": "Animated Needle",
+            "tokenName": "Animated Needle",
+            "biography": {
+                "appearance": "<p>A slender point of tarnished steel hovers perfectly still, its tip drifting as though seeking a target. Its unnerving stillness promises a strike as quick as an adder's, aimed at any gap in armor or flesh.</p>"
+            },
+            "archetype": {
+                "name": "Animated Needle",
+                "description": "<p>A weapon animated by the <strong>Rune of Kinesis</strong> which deals @Rule[damageType.piercing] damage to those it besets.</p>"
+            },
+            "taxonomy": {
+                "name": "Kinetic Animation",
+                "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+            },
+            "items": {
+                "blindsight000000": {
+                    "name": "Blindsight",
+                    "description": "<p>@ref[actor.name]{This creature} perceives its surroundings without the use of sight, sensing the precise location of creatures and objects within 60 feet. It is unaffected by @Condition[blinded], darkness, or invisibility, and any creature it detects this way is treated as visible to it.</p>"
+                },
+                "bloodless0000000": {
+                    "name": "Bloodless",
+                    "description": "<p>The @ref[actor.name]{creature} has no blood, vital organs, or exploitable weak points. It is immune to the @Condition[bleeding] condition, and the @Rule[dice.criticalSuccessThreshold] for <strong>Strikes</strong> against it is increased by 2.</p>"
+                },
+                "falseAppearance0": {
+                    "name": "False Appearance",
+                    "description": "<p>While it remains motionless, the @ref[actor.name]{creature} is indistinguishable from some other object or material.</p>"
+                },
+                "opportunist00000": {
+                    "name": "Opportunist",
+                    "description": "<p>You seize any opportunity you can to capitalize on an enemy who turns their back on you. You may make a @Action[default reactiveStrike] even if you are otherwise @Rule[movement.fullyEngaged].</p>"
+                },
+                "subtleextricatio": {
+                    "name": "Subtle Extrication",
+                    "description": "<p>You understand how to move away from an opponent without exposing yourself to the worst attacks in return. Any @Action[default reactiveStrike] against you is performed with @Rule[dice.bane]{+1 Bane}.</p>"
+                },
+                "lunge00000000000": {
+                    "name": "Lunge",
+                    "description": "<p>You know how to wield light weapons fluidly with a high degree of maneuverability and grace in combat.</p>",
+                    "actions": {
+                        "lunge": {
+                            "name": "Lunge",
+                            "description": "<p>You dart forward nimbly, attacking with sudden and unexpected swiftness to perform a <strong>Strike</strong> with a weapon which scales using @Rule[ability.dexterity] against a single target, with an increased range of <strong>+2 feet</strong>.</p><p>The attack is @Rule[action.difficult], but you do not move from your current position nor does this attack provoke a @Action[default reactiveStrike].</p>"
+                        }
+                    }
+                },
+                "livingWeapon0000": {
+                    "name": "Living Weapon",
+                    "description": "<p>The @ref[actor.name]{creature}'s body is a weapon; while it has only weapons and no armor equipped, it gains its @Rule[ability.toughness] score to its @Rule[defense.parry] defense.</p>"
+                },
+                "weakpoints000000": {
+                    "name": "Weak Points",
+                    "description": "<p>You identify moments of opportunity to strike at an enemy's weak points. When attacking a target that is @Condition[unaware], @Condition[flanked], or @Condition[exposed] using a weapon which scales with @Rule[ability.dexterity], you gain +2 damage to any <strong>Strike</strong>.</p>"
+                },
+                "hamstring0000000": {
+                    "name": "Hamstring",
+                    "description": "<p>You use a slashing weapon to target the legs of an enemy and cripple their movement.</p>",
+                    "actions": {
+                        "hamstring": {
+                            "name": "Hamstring",
+                            "description": "<p>You make <strong>Strike</strong> attack which is @Rule[action.difficult], but if successful, inflicts the @Condition[slowed] condition for <strong>3 Rounds</strong>.</p>",
+                            "effects": {
+                                "Hamstring": {
+                                    "name": "Hamstring"
+                                }
+                            }
+                        }
+                    }
+                },
+                "spear00000000000": {
+                    "name": "Spear",
+                    "description": {
+                        "public": "<p>A weapon of reach and rhythm, the spear features a long shaft tipped with steel, perfect for holding the line or launching with deadly force from behind a shield wall.</p>"
+                    }
                 }
             }
         },
@@ -148,6 +390,10 @@
                 "gestureaspect000": {
                     "name": "Gesture: Aspect",
                     "description": "<p>You infuse the essence of a <strong>Rune</strong> into your body, empowering your own physical form or psyche.</p><p>When you assume a certain <strong>Aspect</strong>, you become more closely attuned to the damage type of the <strong>Rune</strong> used in your spell. You gain <strong>+2 Resistance</strong> to that damage type, and deal an additional <strong>+2 Damage</strong> whenever dealing damage of that type.</p><p>Your <strong>Aspect</strong> lasts for <strong>6 Rounds</strong>. You may only have one active <strong>Aspect</strong>; casting another spell using the <strong>Aspect</strong> gesture replaces the previous effect. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>2 Action</strong> and <strong>1 Focus</strong>.</p>"
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -469,6 +715,10 @@
                             "description": "<p>Your command of the Rune of Frost allows you to manipulate liquids and their thermal properties, producing one of the following effects:</p><ul><li><p>Draw up to one quarter gallon of fresh water from the atmosphere into a container or upon a surface you touch. The created water may be affected by relevant atmospheric properties of your current location.</p></li><li><p>Manipulate the temperature of up to 1 gallon of water, causing it to immediately freeze or thaw. The water need not be in a container; this technique can be used to coat a surface or join two objects together via regelation. Ice created in this way remains frozen for as long as the ambient temperature of the environment allows.</p></li><li><p>Gather up to a six-foot cube of nearby snow, forming it into a solidified sculpture, shape, or shelter.</p></li></ul><p>Condense may only affect a creature or object you can physically touch. You may attempt other uses similar those above, the effectiveness of which is decided by the Gamemaster.</p>"
                         }
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -525,6 +775,10 @@
                             "description": "<p>Your command of the Rune of Frost allows you to manipulate liquids and their thermal properties, producing one of the following effects:</p><ul><li><p>Draw up to one quarter gallon of fresh water from the atmosphere into a container or upon a surface you touch. The created water may be affected by relevant atmospheric properties of your current location.</p></li><li><p>Manipulate the temperature of up to 1 gallon of water, causing it to immediately freeze or thaw. The water need not be in a container; this technique can be used to coat a surface or join two objects together via regelation. Ice created in this way remains frozen for as long as the ambient temperature of the environment allows.</p></li><li><p>Gather up to a six-foot cube of nearby snow, forming it into a solidified sculpture, shape, or shelter.</p></li></ul><p>Condense may only affect a creature or object you can physically touch. You may attempt other uses similar those above, the effectiveness of which is decided by the Gamemaster.</p>"
                         }
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -571,6 +825,10 @@
                 "gesturefan000000": {
                     "name": "Gesture: Fan",
                     "description": "<p>You shape the essence of a <strong>Rune</strong> into a sweeping or splintered arc to strike multiple targets in close proximity.</p><p>The <strong>Fan</strong> gesture scales using <strong>Intellect</strong> and targets a 120 degree arc with a <strong>6 foot</strong> radius. It deals <strong>6 Base Damage</strong> to targets which fail to resist the spell. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>3 Action</strong> and <strong>1 Focus</strong>.</p>"
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -613,6 +871,10 @@
                             "description": "<p>Your command of the Rune of Flame allows you to manipulate fire and thermal energy in creative ways, producing one of the following effects:</p><ul><li><p>Manifest a burst of elemental flame in one inch sphere which can ignite a candle, torch, or other flammable materials.</p></li><li><p>Imbue your body with momentary thermal shielding which provides you with immunity to fire damage on an immediately subsequent action that costs <strong>1 Action</strong> or less.</p></li><li><p>Control the movement of flames within a small area, causing them to flicker, dance, or shift in an animated performance of light and shadow.</p></li></ul><p>Enkindle may only affect a creature or object you can physically touch. You may attempt other uses similar those above, the effectiveness of which is decided by the Gamemaster.</p>"
                         }
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -639,9 +901,6 @@
                 "70JmOia6MhgONfpq": {
                     "name": "Earthen Claw"
                 },
-                "47fiS0EI8OD46Uj2": {
-                    "name": "Elemental Armor"
-                },
                 "gestureaspect000": {
                     "name": "Gesture: Aspect",
                     "description": "<p>You infuse the essence of a <strong>Rune</strong> into your body, empowering your own physical form or psyche.</p><p>When you assume a certain <strong>Aspect</strong>, you become more closely attuned to the damage type of the <strong>Rune</strong> used in your spell. You gain <strong>+2 Resistance</strong> to that damage type, and deal an additional <strong>+2 Damage</strong> whenever dealing damage of that type.</p><p>Your <strong>Aspect</strong> lasts for <strong>6 Rounds</strong>. You may only have one active <strong>Aspect</strong>; casting another spell using the <strong>Aspect</strong> gesture replaces the previous effect. This gesture requires <strong>1 Hand</strong> to cast and has a base cost of <strong>2 Action</strong> and <strong>1 Focus</strong>.</p>"
@@ -667,6 +926,10 @@
                     "description": {
                         "public": "<p>The @ref[actor.name]{creature} has craggy, rock-like skin.</p>"
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         },
@@ -682,9 +945,6 @@
                 "description": "<p>Elemental creatures corresponding to the element of Earth.</p>"
             },
             "items": {
-                "kxuUSxeLhkQ5J1Nn": {
-                    "name": "Elemental Armor"
-                },
                 "Qu8kL7eiBNkcOXpn": {
                     "name": "Earthen Claw"
                 },
@@ -725,6 +985,10 @@
                     "description": {
                         "public": "<p>The @ref[actor.name]{creature} has craggy, rock-like skin.</p>"
                     }
+                },
+                "summoned00000000": {
+                    "name": "Summoned",
+                    "description": "<p>The @ref[actor.name]{creature} was summoned into being by a spellcaster. Its training in the spellcraft used to summon it cannot exceed the training of its summoner.</p>"
                 }
             }
         }

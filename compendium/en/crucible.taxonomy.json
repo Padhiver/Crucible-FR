@@ -7,6 +7,7 @@
         "Monstrosity": "Monstrosity",
         "Undead": "Undead",
         "Giant": "Giant",
+        "Fey": "Fey",
         "Humanoid": "Humanoid",
         "Construct": "Construct",
         "Beast": "Beast",
@@ -17,6 +18,9 @@
         "amphibian0000000": {
             "name": "Amphibian",
             "description": "<p>Beasts which dwell within or nearby water. Amphibians are typically dexterous, but some varieties are powerful or large in size.</p><ul><li><p>@Rule[movement.size]: variable</p></li><li><p>@Rule[movement.stride]: variable</p></li></ul>"
+        },
+        "animatedArmor000": {
+            "name": "Animated Armor"
         },
         "apparatus0000000": {
             "name": "Apparatus",
@@ -50,6 +54,10 @@
             "name": "Hyena",
             "description": "Mammals from the hyena family. Hyenas are carnivorous pack hunters with powerful necks and jaws."
         },
+        "cockatrice000000": {
+            "name": "Cockatrice",
+            "description": "<p>Monstrosities with the body of a wyvern and the head of a rooster, Cockatrices possess the unique ability to petrify other beings using their breath attack.</p>"
+        },
         "drake00000000000": {
             "name": "Drake",
             "description": "<p>Serpentine creatures which are lesser kin of dragons. Drakes generally live and hunt in packs, unlike more solitary full dragons. Drakes range from younger and smaller varieties often called \"Drakelings\" to huge specimens sometimes referred to as \"Ultra Drakes\".</p><p>Observed size variations include:</p><ul><li><p><strong>Drakeling</strong>: Size 3, Stride 10</p></li><li><p><strong>Drake</strong>: Size 6, Stride 16</p></li><li><p><strong>Ultra Drake</strong>: Size 9, Stride 12</p></li></ul><p>Different types of Drakes feature a different range of damage resistances and vulnerabilities depending on their sub-species.</p>"
@@ -70,6 +78,10 @@
             "name": "Frost Elemental",
             "description": "<p>Elemental creatures corresponding to the element of Frost.</p>"
         },
+        "frostOoze0000000": {
+            "name": "Frost Ooze",
+            "description": "<p>A heaving mass of frozen rot, its translucent body clouded with dead leaves, bones and dark swamp muck. A sickly reek and a creeping frost rise from wherever it oozes. Frost crystals form and crack across its surface, and its stench poisons the air around it.</p>"
+        },
         "ghoul00000000000": {
             "name": "Ghoul",
             "description": "<p>Malevolent and cunning undead who retain enough of their mortal cognition to construct and execute upon plans and schemes to torment or destroy living creatures.</p>"
@@ -77,6 +89,10 @@
         "graveHound000000": {
             "name": "Grave Hound",
             "description": "<p>Terrible undead canines who have fallen to corruption and become servants of undeath. Grave Hounds are found as guardians of unholy places, companions to the forces of undeath, or as terrible packs dispatched to hunt and terrorize the living.</p>"
+        },
+        "hadrosaur0000000": {
+            "name": "Hadrosaur",
+            "description": "<p>Herbivorous dinosaurs easily picked out by their duck-bill-like snouts and the large crests on their heads.</p>"
         },
         "harbinger0000000": {
             "name": "Harbinger",
@@ -86,6 +102,22 @@
             "name": "Hobgoblin",
             "description": "Hobgoblins are humanoids which typically congregate in martial societies which are orderly and disciplined. Hobgoblins are both cunning and uncompromising, making dangerous foes or powerful allies."
         },
+        "jellyfish0000000": {
+            "name": "Jellyfish",
+            "description": "<p>Invertebrate sea creatures known for their amorphous translucent bodies.</p>"
+        },
+        "kelpie0000000000": {
+            "name": "Kelpie",
+            "description": "<p>Shapeshifting Fey beings which reside in and around bodies of water, their natural form is that of an imposing horse, but for the water weeds appearing to make up their manes and tails. They are capable of shifting into equine and humanoid forms, and often do so in order to lure unsuspecting victims to a watery grave.</p>"
+        },
+        "kineticAnimation": {
+            "name": "Kinetic Animation",
+            "description": "<p>An embodiment of the metamagical concept of Kinesis.</p>"
+        },
+        "mammoth000000000": {
+            "name": "Mammoth",
+            "description": "<p>A hulking, thick-furred elephantid well adapted to the cold. Its tusks twist in spirals and grow to impressive lengths.</p>"
+        },
         "moose00000000000": {
             "name": "Moose",
             "description": "<p>A slightly goofy, bent-nosed face does little to detract from the imposing height and bulk of this ungulate.</p>"
@@ -93,6 +125,10 @@
         "mudElemental0000": {
             "name": "Mud Elemental",
             "description": "<p>Shapeless elementals of caustic mud and sludge: soft, mindless, and corrosive. They engulf and dissolve what they cannot crush.</p>"
+        },
+        "naiad00000000000": {
+            "name": "Naiad",
+            "description": "<p>Water nymphs — Fey protectors of freshwater bodies of water. Naiads typically resemble female humanoids, and each is bound to a particular body of water, from which they will not usually stray far willingly; though it is possible for a Naiad to bind themselves to a new body of water, should the need or desire arise.</p>"
         },
         "ogre000000000000": {
             "name": "Ogre",

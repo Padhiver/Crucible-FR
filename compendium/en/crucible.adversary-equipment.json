@@ -93,6 +93,12 @@
                 "public": "<p>The @ref[actor.name]{creature} has long, piercing fangs.</p>"
             }
         },
+        "feet000000000000": {
+            "name": "Feet",
+            "description": {
+                "public": "<p>The @ref[actor.name]{creature} can attack using feet with no claws or hooves.</p>"
+            }
+        },
         "fists00000000000": {
             "name": "Fists",
             "description": {
@@ -129,6 +135,12 @@
                 "public": "<p>The @ref[actor.name]{creature} has formidable claws, each the size of a steel blade.</p>"
             }
         },
+        "giantFeet0000000": {
+            "name": "Giant Feet",
+            "description": {
+                "public": "<p>The @ref[actor.name]{creature} has feet of such magnitude that they can be used as powerful weapons, bludgeoning those caught underfoot.</p>"
+            }
+        },
         "giantJaws0000000": {
             "name": "Giant Jaws",
             "description": {
@@ -139,6 +151,12 @@
             "name": "Giant Tail",
             "description": {
                 "public": "<p>The @ref[actor.name]{creature} has a trunk-thick tail that sweeps and slams.</p>"
+            }
+        },
+        "giantTusks000000": {
+            "name": "Giant Tusks",
+            "description": {
+                "public": "<p>The @ref[actor.name]{creature} has substantial tusks which it uses to bludgeon its foes.</p>"
             }
         },
         "heavyCarapace000": {
